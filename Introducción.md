@@ -1,0 +1,1 @@
+El proyecto consiste en hacer uso de un acelerómetro como control para un videojuego en una interfaz desarrollada con python. se utilizó el DEMOQE128 para la adquisición, entramado, y filtrado de la data, además de un circuito de protección para el sensor y el microcontrolador.
