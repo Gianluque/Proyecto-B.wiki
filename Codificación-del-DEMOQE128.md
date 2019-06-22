@@ -1,0 +1,1 @@
+Para el procesamiento de la data, se debia cumplir con las siguientes especificaciones
