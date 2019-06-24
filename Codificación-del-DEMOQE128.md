@@ -39,9 +39,9 @@ int fir(buffer *buffercito, char coef[], char tap ){
 ## Entramado de la data
 Debido a que se necesitan enviar la data equivalente a dos enteros, será necesario entonces utilizar un byte adicional para que se puedan establecer los bits de sincronización de la data, de la siguiente forma: 
 
-	![imagen](https://user-images.githubusercontent.com/38341153/59985914-2a94b300-9602-11e9-8c51-38f1c633130e.png)
+![imagen](https://user-images.githubusercontent.com/38341153/59985914-2a94b300-9602-11e9-8c51-38f1c633130e.png)
 
-Se usa el bit más significativo del primer byte como 0 para establecer la sincronización de la data, el resto representa la data en si misma donde los dos primeros bytes corresponden al canal 1 y los otros dos al canal 2, el quinto byte es el que se uso como auxiliar el cual almacena la data de dos canales digitales y los bits mas significativos de cada byte, donde b1 representa el byte 1, b2 el byte 2 y así. Se decidió dejar el byte auxiliar de ultimo porque era más fácil realizar el entramado manejando enteros.
+Se usa el bit más significativo del primer byte como 0 para establecer la sincronización de la data, el resto representa la data en si misma donde los dos primeros bytes corresponden al canal 1 y los otros dos al canal 2, el quinto byte es el que se uso como auxiliar el cual almacena la data de dos canales digitales y los bits mas significativos de cada byte, donde a representa el byte 1, b el byte 2 y así. Se decidió dejar el byte auxiliar de ultimo porque era más fácil realizar el entramado manejando enteros.
 
 
 ## Envio de la data: 
